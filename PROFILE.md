@@ -7,3 +7,4 @@ Pull Shark Bronze 2
 Pull Shark Bronze 3
 Pull Shark Bronze 4
 Pull Shark Bronze 5
+Pull Shark Bronze 6
