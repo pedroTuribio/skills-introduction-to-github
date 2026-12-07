@@ -5,3 +5,4 @@ Badge upgrade 2
 Pull Shark Bronze 1
 Pull Shark Bronze 2
 Pull Shark Bronze 3
+Pull Shark Bronze 4
